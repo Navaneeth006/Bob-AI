@@ -145,7 +145,7 @@ Bob-AI/
 # ⚡ Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Bob-AI.git
+git clone https://github.com/Navaneeth006/Bob-AI.git
 
 cd Bob-AI
 
