@@ -1,0 +1,34 @@
+:root {
+  color-scheme: dark;
+  --accent: #a855f7;
+  --accent2: #ec4899;
+}
+* { box-sizing: border-box; }
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+body {
+  position: relative;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#orb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: transparent;
+}
+#fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  place-items: center;
+  color: rgba(200, 170, 255, .55);
+  letter-spacing: .5em;
+  font-size: 12px;
+}
